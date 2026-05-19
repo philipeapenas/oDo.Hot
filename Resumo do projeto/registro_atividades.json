@@ -1,0 +1,15 @@
+{
+  "project": "oDo.Hot",
+  "tracks": [
+    {
+      "id": "track_001",
+      "title": "Construcao do MVP — Central de Modelos",
+      "status": "in_progress",
+      "skills_envolvidas": ["ceo-dodo", "frontend-expert", "dev-expert"],
+      "started_at": "2026-05-17T01:35:00-03:00",
+      "completed_at": null,
+      "current_phase": "L - Link",
+      "notes": "Fase V concluida. Iniciando Fase L."
+    }
+  ]
+}
